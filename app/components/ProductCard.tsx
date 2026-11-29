@@ -1,7 +1,7 @@
 type ProductCardProps = {
     name: string;
     price: number;
-    category?: string; 
+    category?: string;
     isAvailable?: boolean;
 };
 
